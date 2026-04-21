@@ -1,0 +1,15 @@
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+
+# Runtime/state data
+.data/
+
+# Dependencies and build artifacts
+node_modules/
+dist/
+
+# Logs and misc
+*.log
+.DS_Store
